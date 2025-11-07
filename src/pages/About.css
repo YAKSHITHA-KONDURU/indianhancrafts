@@ -1,0 +1,190 @@
+.about-page {
+  min-height: 100vh;
+}
+
+.about-hero {
+  background: linear-gradient(135deg, #8B4513 0%, #C85A17 100%);
+  color: #fff;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.about-content {
+  padding: 4rem 0;
+}
+
+.mission-section,
+.story-section,
+.values-section,
+.impact-section {
+  margin-bottom: 5rem;
+}
+
+.mission-section h2,
+.story-section h2,
+.values-section h2,
+.impact-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: #8B4513;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.mission-card {
+  background: #fff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mission-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(200, 90, 23, 0.15);
+}
+
+.mission-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.mission-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: #8B4513;
+  margin-bottom: 1rem;
+}
+
+.mission-card p {
+  line-height: 1.8;
+  color: #5a3a2a;
+}
+
+.story-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.story-text p {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #5a3a2a;
+  margin-bottom: 1.5rem;
+}
+
+.story-image {
+  height: 400px;
+  background: linear-gradient(135deg, #C85A17 0%, #8B4513 100%);
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.story-pattern {
+  width: 100%;
+  height: 100%;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M20,20 Q50,50 80,20" stroke="%23FFD700" stroke-width="0.5" fill="none" opacity="0.2"/><path d="M20,40 Q50,70 80,40" stroke="%23FFD700" stroke-width="0.5" fill="none" opacity="0.2"/><circle cx="50" cy="50" r="3" fill="%23FFD700" opacity="0.3"/></svg>');
+  background-size: 150px 150px;
+}
+
+.values-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.value-item {
+  background: #faf8f5;
+  padding: 2rem;
+  border-radius: 12px;
+  border-left: 4px solid #C85A17;
+}
+
+.value-item h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: #8B4513;
+  margin-bottom: 0.75rem;
+}
+
+.value-item p {
+  line-height: 1.8;
+  color: #5a3a2a;
+}
+
+.impact-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.stat {
+  background: linear-gradient(135deg, #faf8f5 0%, #fff 100%);
+  padding: 2.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s;
+}
+
+.stat:hover {
+  transform: translateY(-5px);
+}
+
+.stat-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #C85A17;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 1.1rem;
+  color: #5a3a2a;
+  font-weight: 500;
+}
+
+@media (max-width: 968px) {
+  .story-content {
+    grid-template-columns: 1fr;
+  }
+
+  .story-image {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 3rem 1.5rem;
+  }
+
+  .mission-section h2,
+  .story-section h2,
+  .values-section h2,
+  .impact-section h2 {
+    font-size: 2rem;
+  }
+
+  .mission-grid,
+  .values-list {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
